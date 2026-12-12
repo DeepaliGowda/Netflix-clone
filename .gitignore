@@ -34,3 +34,7 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# Generated native projects (Continuous Native Generation): recreate with `npx expo prebuild --clean`
+/android
+/ios

@@ -2,6 +2,19 @@
   "expo": {
     "name": "netflix-clone",
     "slug": "netflix-clone",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "scheme": "netflixclone",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.deepali.netflixclone"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.deepali.netflixclone"
+    }
   }
 }
